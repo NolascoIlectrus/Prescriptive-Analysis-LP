@@ -1,6 +1,6 @@
 # Prescriptive-Analysis-LP
 
-Projeto de grupo da cadeira de **Análise Prescritiva** Mestrado em Data Science - 2026/2027.
+Projeto de **Análise Prescritiva** Data Science.
 
 Aplica três paradigmas de otimização matemática a problemas reais da empresa fictícia **LusoTorra, S.A.** (torrefadora portuguesa de café):
 
