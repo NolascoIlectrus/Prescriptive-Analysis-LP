@@ -1,6 +1,6 @@
 # Prescriptive-Analysis-LP
 
-Projeto de **Análise Prescritiva** Data Science.
+Projeto de **Análise Prescritiva** - Data Science.
 
 Aplica três paradigmas de otimização matemática a problemas reais da empresa fictícia **LusoTorra, S.A.** (torrefadora portuguesa de café):
 
